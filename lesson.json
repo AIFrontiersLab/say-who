@@ -1,0 +1,17 @@
+{
+  "id": "multi-agent-01-required-input",
+  "title": "Elect a coordinator with a required input check",
+  "objective": "Before you elect a coordinator, apply this check. Require a nonblank input string. On failure, request missing input.",
+  "scenario": "Parallel research agents coordinate revisions to a shared briefing. The next requested operation is to elect a coordinator.",
+  "family": "multi-agent",
+  "difficulty": "foundation",
+  "prerequisites": [
+    "route-skill"
+  ],
+  "decision": {
+    "operation": "elect a coordinator",
+    "guard": "required-input",
+    "field": "input_present",
+    "recovery": "request missing input"
+  }
+}

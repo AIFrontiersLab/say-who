@@ -1,0 +1,17 @@
+{
+  "briefing": "harbor",
+  "revision": 7,
+  "agents": [
+    {"id":"aya", "online":true, "revision":7, "vote":"ben"},
+    {"id":"ben", "online":true, "revision":7, "vote":"ben"},
+    {"id":"cleo", "online":true, "revision":7, "vote":"ben"},
+    {"id":"dev", "online":true, "revision":6, "vote":"aya"},
+    {"id":"eli", "online":false, "revision":7, "vote":"aya"}
+  ],
+  "edits": [
+    {"author":"cleo","section":"methods","base":7,"text":"Use the morning log only."},
+    {"author":"dev","section":"weather","base":6,"text":"Fog delayed two vessels."},
+    {"author":"ben","section":"arrivals","base":7,"text":"Twelve vessels arrived."},
+    {"author":"aya","section":"arrivals","base":7,"text":"Eleven vessels arrived."}
+  ]
+}

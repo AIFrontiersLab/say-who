@@ -1,0 +1,8 @@
+{
+  "briefing":"harbor", "revision":7,
+  "agents":[
+    {"id":"aya","online":true,"revision":7,"vote":"aya"},
+    {"id":"aya","online":true,"revision":7,"vote":"ben"}
+  ],
+  "edits":[]
+}
